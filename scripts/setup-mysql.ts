@@ -1,7 +1,7 @@
 /**
  * scripts/setup-mysql.ts
  * Inisialisasi database MySQL di Laragon (cip_cop_db), membuat tabel,
- * dan mengisi 42 data awal Line RIA agar langsung muncul di phpMyAdmin.
+ * dan mengisi 42 data awal Line Alpha agar langsung muncul di phpMyAdmin.
  */
 
 import mysql from "mysql2/promise";
@@ -65,7 +65,7 @@ async function setup() {
   }
   console.log("✅ Master data station, alias, dan personil berhasil di-seed.");
 
-  // Pindahkan 42 data awal Line RIA
+  // Pindahkan 42 data awal Line Alpha
   const initial = generateInitialDataset();
   let inserted = 0;
   for (const r of initial) {

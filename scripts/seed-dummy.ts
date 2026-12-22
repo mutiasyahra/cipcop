@@ -1,6 +1,6 @@
 /**
  * scripts/seed-dummy.ts
- * Manual seeding 42 data dummy historis Line RIA untuk environment LOKAL saja.
+ * Manual seeding 42 data dummy historis Line Alpha untuk environment LOKAL saja.
  * Dilarang dijalankan di database cloud/Aiven.
  */
 
@@ -14,7 +14,7 @@ async function runSeed() {
     process.exit(1);
   }
 
-  console.log("🌱 Menyiapkan database dan seeding data dummy Line RIA...");
+  console.log("🌱 Menyiapkan database dan seeding data dummy Line Alpha...");
   await initDatabase();
 
   const initial = generateInitialDataset();
